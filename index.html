@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConnect | Virtual Classroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<section id="authPage" class="auth-page">
+
+    <div class="auth-container">
+
+        <div class="auth-left">
+            <div class="brand">
+                <span class="brand-icon">E</span>
+                <h2>EduConnect</h2>
+            </div>
+
+            <div class="auth-message">
+                <h1>Learning Made<br>Simple & Smart.</h1>
+                <p>
+                    Connect with your classes, manage assignments
+                    and make your learning journey better.
+                </p>
+            </div>
+
+            <div class="auth-decoration">
+                <span>📚</span>
+                <span>💻</span>
+                <span>🎓</span>
+            </div>
+        </div>
+
+        <div class="auth-right">
+
+            <div class="auth-tabs">
+                <button id="loginTab" class="active">
+                    Login
+                </button>
+
+                <button id="registerTab">
+                    Register
+                </button>
+            </div>
+
+
+            <form id="loginForm">
+
+                <h2>Welcome Back!</h2>
+                <p class="form-description">
+                    Login to continue your learning.
+                </p>
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="primary-btn">
+                    Login to Dashboard
+                </button>
+
+                <p class="switch-text">
+                    Don't have an account?
+                    <span id="goRegister">Register here</span>
+                </p>
+
+            </form>
+
+
+            
+
+            <form id="registerForm" hidden>
+
+                <h2>Create Account</h2>
+                <p class="form-description">
+                    Join EduConnect and start learning.
+                </p>
+
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label>Password</label>
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Create password (minimum 6 characters)"
+                    minlength="6"
+                    required
+                >
+
+                <label>Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm your password"
+                    required
+                >
+
+                <button type="submit" class="primary-btn">
+                    Create Account
+                </button>
+
+                <p class="switch-text">
+                    Already have an account?
+                    <span id="goLogin">Login here</span>
+                </p>
+
+            </form>
+
+            <p id="authMessage" class="auth-message-text"></p>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<div id="appShell" class="app-shell" hidden>
+
+
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <span class="brand-icon">E</span>
+            <h2>EduConnect</h2>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="navigation">
+
+            <button class="nav-link active" data-page="overview">
+                <span>🏠</span> Overview
+            </button>
+
+            <button class="nav-link" data-page="classes">
+                <span>📚</span> My Classes
+            </button>
+
+            <button class="nav-link" data-page="assignments">
+                <span>📝</span> Assignments
+            </button>
+
+            <button class="nav-link" data-page="resources">
+                <span>📂</span> Resources
+            </button>
+
+            <button class="nav-link" data-page="profile">
+                <span>👤</span> My Profile
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Learning is a journey.</p>
+            <button id="logoutBtn" class="logout-btn">
+                🚪 Logout
+            </button>
+        </div>
+
+    </aside>
+
+
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2 id="pageTitle">Overview</h2>
+                <p>Welcome to your learning space.</p>
+            </div>
+
+            <div class="topbar-right">
+                <button id="themeBtn" class="theme-btn">
+                    🌙
+                </button>
+
+                <div class="user-mini">
+                    <div class="user-avatar" id="headerAvatar">S</div>
+                    <span id="headerName">Student</span>
+                </div>
+            </div>
+
+        </header>
+
+
+        
+
+        <section class="page active" id="overview">
+
+            <div class="hero">
+
+                <div class="hero-content">
+                    <span class="hero-tag">YOUR LEARNING SPACE</span>
+
+                    <h1>Learn Something<br>New Every Day!</h1>
+
+                    <p>
+                        Manage your classes, complete assignments
+                        and explore useful learning resources.
+                    </p>
+
+                    <button class="hero-btn" data-go="classes">
+                        Explore Classes →
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+                        alt="Students learning together"
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="section-heading">
+                <h2>Your Overview</h2>
+                <p>Track your learning activity.</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>📚</span>
+                    <h3>03</h3>
+                    <p>Enrolled Classes</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>📝</span>
+                    <h3 id="pendingCount">03</h3>
+                    <p>Pending Assignments</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>✅</span>
+                    <h3 id="completedCount">00</h3>
+                    <p>Completed Tasks</p>
+                </div>
+
+            </div>
+
+
+            <div class="section-heading">
+                <h2>Upcoming Classes</h2>
+            </div>
+
+            <div class="upcoming-card">
+                <div class="class-icon">💻</div>
+                <div>
+                    <h3>Python Programming</h3>
+                    <p>Introduction to Python Functions</p>
+                    <small>Today · 10:00 AM</small>
+                </div>
+                <button class="small-btn" data-go="classes">
+                    View
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- MY CLASSES PAGE -->
+
+        <section class="page" id="classes">
+
+            <div class="section-heading">
+                <h2>My Classes</h2>
+                <p>Explore your enrolled subjects.</p>
+            </div>
+
+            <input
+                type="search"
+                id="courseSearch"
+                class="search-input"
+                placeholder="Search your classes..."
+            >
+
+            <div class="courses-grid">
+
+                <div class="course-card" data-search="python programming">
+                    <img
+                        src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=700"
+                        alt="Python programming"
+                    >
+                    <div class="course-info">
+                        <span class="course-label">PROGRAMMING</span>
+                        <h3>Python Programming</h3>
+                        <p>Learn Python from basics to advanced concepts.</p>
+                        <button class="course-btn">Join Classroom</button>
+                    </div>
+                </div>
+
+                <div class="course-card" data-search="web development html css javascript">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                        alt="Web development"
+                    >
+                    <div class="course-info">
+                        <span class="course-label">DEVELOPMENT</span>
+                        <h3>Web Development</h3>
+                        <p>Learn HTML, CSS and JavaScript.</p>
+                        <button class="course-btn">Join Classroom</button>
+                    </div>
+                </div>
+
+                <div class="course-card" data-search="engineering mathematics">
+                    <img
+                        src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=700"
+                        alt="Mathematics"
+                    >
+                    <div class="course-info">
+                        <span class="course-label">MATHEMATICS</span>
+                        <h3>Engineering Mathematics</h3>
+                        <p>Understand mathematical concepts and formulas.</p>
+                        <button class="course-btn">Join Classroom</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+     
+
+        <section class="page" id="assignments">
+
+            <div class="section-heading">
+                <h2>My Assignments</h2>
+                <p>Manage your daily academic tasks.</p>
+            </div>
+
+            <form id="taskForm" class="task-form">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new assignment..."
+                    required
+                >
+
+                <button type="submit" class="primary-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+            <div id="taskList" class="task-list"></div>
+
+        </section>
+
+
+        
+
+        <section class="page" id="resources">
+
+            <div class="section-heading">
+                <h2>Learning Resources</h2>
+                <p>Useful websites to improve your skills.</p>
+            </div>
+
+            <div class="resources-grid">
+
+                <a href="https://docs.python.org/3/"
+                   target="_blank" class="resource-card">
+                    <span>🐍</span>
+                    <h3>Python Documentation</h3>
+                    <p>Official Python learning resources.</p>
+                    <strong>Explore →</strong>
+                </a>
+
+                <a href="https://developer.mozilla.org/"
+                   target="_blank" class="resource-card">
+                    <span>🌐</span>
+                    <h3>MDN Web Docs</h3>
+                    <p>Learn HTML, CSS and JavaScript.</p>
+                    <strong>Explore →</strong>
+                </a>
+
+                <a href="https://www.khanacademy.org/"
+                   target="_blank" class="resource-card">
+                    <span>📐</span>
+                    <h3>Khan Academy</h3>
+                    <p>Study mathematics and other subjects.</p>
+                    <strong>Explore →</strong>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <section class="page" id="profile">
+
+            <div class="section-heading">
+                <h2>My Profile</h2>
+                <p>View your account information.</p>
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-avatar" id="profileAvatar">S</div>
+
+                <h2 id="profileName">Student Name</h2>
+                <p id="profileEmail">student@example.com</p>
+
+                <div class="profile-details">
+                    <div>
+                        <span>Full Name</span>
+                        <strong id="detailName">Student Name</strong>
+                    </div>
+
+                    <div>
+                        <span>Email Address</span>
+                        <strong id="detailEmail">student@example.com</strong>
+                    </div>
+                </div>
+
+                <button id="editProfileBtn" class="primary-btn">
+                    Edit Profile
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
